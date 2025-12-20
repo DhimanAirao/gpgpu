@@ -7,6 +7,8 @@
 // #include <stdlib.h>
 #include <cstdlib>
 #include <ostream>
+#include <cstdint>
+
 
 #include "kernel_compile_defs.h"
 

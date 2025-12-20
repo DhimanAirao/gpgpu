@@ -53,6 +53,7 @@ verilate(verigpu_runtime
         ${SRC}/float/float_add_pipeline.sv
         ${SRC}/int/chunked_add_task.sv
         ${SRC}/int/chunked_sub_task.sv
+        ${SRC}/int/int_params.sv
         ${SRC}/generated/mul_pipeline_cycle_32bit_2bpc.sv
         ${SRC}/generated/mul_pipeline_cycle_24bit_2bpc.sv
         ${SRC}/float/float_mul_pipeline.sv

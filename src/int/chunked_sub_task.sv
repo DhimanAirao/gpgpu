@@ -9,8 +9,6 @@ task chunked_sub_task(
     input [adder_width - 1:0] b,
     output reg [adder_width - 1:0] out
 );
-    parameter adder_width = 32;
-    parameter half_width = adder_width / 2;
 
     reg [half_width - 1:0] a1, a0;
     reg [half_width - 1:0] b1, b0;
